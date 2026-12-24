@@ -1,6 +1,6 @@
 # Fluffstorm – Privacy Policy
 
-_Last updated: 2026-12-12_
+_Last updated: 2026-12-24_
 
 This policy explains what data the game **Fluffstorm** (Android, package `com.kutyusz.fluffstorm`) uses. The game is made by **Ádám Benke** ("we"). Questions: **kutyuszdev@gmail.com**.
 
@@ -32,11 +32,16 @@ Google uses this data to show ads, to measure them, to prevent fraud and, if you
 
 The data is sent over an encrypted connection.
 
+## Legal basis (EEA, UK and Switzerland)
+- What the game stores stays on your device; the developer does not receive it.
+- Ad-related processing that needs consent (such as personalised ads and storing or reading information on your device) is based on the consent you give in the consent message (GDPR Art. 6(1)(a)). You can withdraw it at any time (**Settings → Privacy options**).
+- If you do not consent, Google may still show non-personalised or limited ads. These still use some data, for example for frequency capping, fraud prevention and aggregated ad reporting, as described in Google's policies.
+
 ## Children
 Fluffstorm is not directed at children under 13, and we do not knowingly collect data from them. The ads are limited to content suitable for ages 13 and older.
 
 ## Your rights
-Because we do not receive or store personal data ourselves, there is nothing we can look up, export or delete about you. For data held by Google, use the links above or Google's tools at https://myaccount.google.com. You can always stop all data collection by uninstalling the game.
+Depending on where you live (for example under the GDPR), you have the right to access, correct or delete your personal data, to restrict or object to its processing, to data portability, and to withdraw your consent at any time (**Settings → Privacy options**). Because the developer does not receive or store personal data, there is usually nothing to find about you on their side; for data held by Google, use Google's tools at https://myaccount.google.com and https://myadcenter.google.com. You can also lodge a complaint with your data protection authority (in Hungary: Nemzeti Adatvédelmi és Információszabadság Hatóság, https://naih.hu). You can always stop all data collection by uninstalling the game.
 
 ## Changes
 If this policy changes, the new version will be posted at this address with a new date at the top.

@@ -1,11 +1,11 @@
 # Privacy Policy – OfflineCut: Local Video Editor
 
-Last updated: 2026-12-04
+Last updated: 2026-12-24
 
 OfflineCut ("the app") is a video editor that edits your media entirely on your device. This policy explains what stays on your device and what the advertising service built into the app may collect.
 
 ## Who is responsible
-The app is published on Google Play by Ádám Benke, Nagy Lajos király útja 8, staircase A, 3rd floor, door 12, 7622 Pécs, Hungary ("we"). For any privacy question or request, write to kutyuszdev@gmail.com.
+The app is published on Google Play by Ádám Benke ("we"). For any privacy question or request, write to kutyuszdev@gmail.com.
 
 ## Your media and projects
 - Videos, photos and audio you choose are read only to edit them. You choose them through the Android Photo Picker or the system file picker; the app does not scan your storage.
