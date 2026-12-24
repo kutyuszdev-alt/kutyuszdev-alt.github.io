@@ -7,7 +7,7 @@ Last changed: 2026-12-24
 
 Gelmo has no accounts, no analytics and no purchases. It shows one ad: a banner at the top of the screen, from Google AdMob.
 
-**What Google collects for the ads.** The advertising ID of your phone and other device identifiers, its IP address (which tells roughly where you are), how the ad was shown and tapped, and data about crashes and speed. Google uses it to choose and measure ads and to prevent fraud, and may share it with its ad partners. The data is sent over an encrypted connection. How Google uses it: https://policies.google.com/technologies/partner-sites
+**What Google collects for the ads.** The advertising ID of your phone and other device identifiers, its IP address (which tells roughly where you are), how the ad was shown and tapped, and data about crashes and speed. Google uses it to choose and measure ads, for analytics and to prevent fraud, and may share it with its ad partners. The data is sent over an encrypted connection. How Google uses it: https://policies.google.com/technologies/partner-sites
 
 **Your choice.** Where the law asks for it, the game asks for your consent before the first ad. You can change your answer in Settings, under Ad privacy choices. In the Android settings you can delete or reset the advertising ID. Without a network the game works fully, and shows no ads.
 
