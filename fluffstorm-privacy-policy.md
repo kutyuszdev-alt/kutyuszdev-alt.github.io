@@ -1,13 +1,13 @@
 # Fluffstorm – Privacy Policy
 
-_Last updated: 2026-12-24_
+_Last updated: 2026-12-29_
 
 This policy explains what data the game **Fluffstorm** (Android, package `com.kutyusz.fluffstorm`) uses. The game is made by **Ádám Benke** ("we"). Questions: **kutyuszdev@gmail.com**.
 
 ## The short version
 - The game has no accounts, no sign-in, no chat and no in-app purchases.
 - Your progress (unlocks, gems, settings, the current run) is saved **only on your device**. We never receive it.
-- The game shows **one kind of ad**: an optional video you can choose to watch to continue a run after you lose. These ads come from **Google AdMob**, and Google collects some data to show them (see below).
+- The game shows **two kinds of ads**: a small banner at the top of the screen, and an optional video you can choose to watch, once per run, to continue after you lose. These ads come from **Google AdMob**, and Google collects some data to show them (see below).
 - In the EU, EEA, UK and Switzerland the game asks for your consent before ads use personal data. You can change your choice at any time under **Settings → Privacy options**.
 
 ## Data the game stores on your device
@@ -16,7 +16,7 @@ The game saves your progress and settings in its own app storage on your phone. 
 We do not use any analytics, crash-reporting or tracking service of our own.
 
 ## Ads (Google AdMob)
-When you choose to watch an ad, and to get an ad ready before that, the Google Mobile Ads SDK inside the game may collect and share:
+To load and show the banner and the optional video, the Google Mobile Ads SDK inside the game may collect and share:
 - your device's **advertising ID**,
 - your **IP address** and a rough **location** derived from it,
 - **device and app information** (for example the phone model, operating system version, language and app version),
