@@ -1,6 +1,7 @@
 :root { --bg: #f7f6f9; --ink: #221f2e; --soft: #5b566b; --line: #dcd8e4; --accent: #4a3a86; --band: #ece8f4; }
 .gelmo { --accent: #1f6b6b; --band: #e0eeee; }
 .fluffstorm { --accent: #6a2bb0; --band: #f0e4fa; }
+.sudokuwhy { --accent: #1e5945; --band: #e3ede8; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
 header { background: var(--band); padding: 40px max(20px, calc((100% - 960px) / 2)); display: flex; gap: 24px; align-items: flex-start; }
@@ -31,3 +32,11 @@ footer { border-top: 1px solid var(--line); margin-top: 32px; color: var(--soft)
   .shots { grid-template-columns: repeat(2, 1fr); }
   dl div { grid-template-columns: 1fr; gap: 0; }
 }
+ol { margin: 0 0 12px; padding-left: 24px; max-width: 68ch; }
+table { border-collapse: collapse; margin: 0 0 16px; }
+th, td { text-align: left; padding: 7px 24px 7px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--soft); font-weight: 600; }
+.technique { display: grid; grid-template-columns: 1fr 340px; gap: 32px; align-items: start; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.technique h3 { font-size: 21px; margin: 0 0 6px; }
+.technique img { width: 100%; height: auto; display: block; }
+@media (max-width: 760px) { .technique { grid-template-columns: 1fr; gap: 12px; } .technique img { max-width: 340px; } }

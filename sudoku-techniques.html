@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17 sudoku techniques with examples, and how often you need them</title>
+<meta name="description" content="17 sudoku solving techniques in learning order, from hidden singles to simple coloring, each with a real board, how to find it, and how often a puzzle needs it.">
+<link rel="canonical" href="https://kutyuszdev-alt.github.io/sudoku-techniques.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="17 sudoku techniques with examples, and how often you need them">
+<meta property="og:description" content="17 sudoku solving techniques in learning order, from hidden singles to simple coloring, each with a real board, how to find it, and how often a puzzle needs it.">
+<meta property="og:url" content="https://kutyuszdev-alt.github.io/sudoku-techniques.html">
+<meta property="og:image" content="https://kutyuszdev-alt.github.io/img/sudoku-x-wing.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="games.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "17 sudoku techniques, with examples and how often you need them", "description": "17 sudoku solving techniques in learning order, from hidden singles to simple coloring, each with a real board, how to find it, and how often a puzzle needs it.", "url": "https://kutyuszdev-alt.github.io/sudoku-techniques.html", "image": "https://kutyuszdev-alt.github.io/img/sudoku-x-wing.jpg", "inLanguage": "en", "datePublished": "2026-12-30", "author": {"@type": "Organization", "name": "Kutyusz", "url": "https://kutyuszdev-alt.github.io/"}}</script>
+</head>
+<body class="sudokuwhy">
+<header>
+<div>
+<h1>17 sudoku techniques, with examples and how often you need them</h1>
+<p class="lead">If you are stuck on a sudoku, look for hidden and naked singles first, then for pointing and naked pairs. In 26,000 puzzles that we generated and solved by logic, 77% needed nothing harder than singles. Below are all 17 techniques in the order to learn them.</p>
+</div>
+</header>
+<main>
+<h2>What to try when you are stuck</h2>
+<ol>
+<li>Check for mistakes. If a number is wrong, no technique helps.</li>
+<li>Look for <a href="#hidden-single">hidden singles</a>, number by number, in every box.</li>
+<li>Look for <a href="#naked-single">naked singles</a> in the fullest rows, columns and boxes.</li>
+<li>Write notes into all the empty cells, then look for <a href="#pointing">pointing</a> and <a href="#naked-pair">naked pairs</a>.</li>
+<li>Follow one number at a time for an <a href="#x-wing">X-Wing</a> or a <a href="#skyscraper">Skyscraper</a>, and check the cells with two notes for an <a href="#xy-wing">XY-Wing</a>.</li>
+</ol>
+<p>In the pictures the rows are counted from the top, the columns from the left, and the boxes from left to right, row by row. So box 1 is at the top left, and box 9 at the bottom right.</p>
+<h2>How often does a sudoku need each technique?</h2>
+<p>We made 30,000 random sudokus with the generator of <a href="sudoku-why.html">Sudoku Why</a>, and solved them with these 17 techniques. 26,000 of them (87%) could be solved without guessing. This is how many of those need each technique:</p>
+<table>
+<thead><tr><th>Technique</th><th>Level</th><th>Puzzles that need it</th></tr></thead>
+<tbody>
+<tr><td><a href="#hidden-single">Hidden single</a></td><td>Easy</td><td>100%</td></tr>
+<tr><td><a href="#naked-single">Naked single</a></td><td>Easy</td><td>31.4%</td></tr>
+<tr><td><a href="#pointing">Pointing</a></td><td>Medium</td><td>19.1%</td></tr>
+<tr><td><a href="#claiming">Claiming</a></td><td>Medium</td><td>5.3%</td></tr>
+<tr><td><a href="#naked-pair">Naked pair</a></td><td>Medium</td><td>7.7%</td></tr>
+<tr><td><a href="#hidden-pair">Hidden pair</a></td><td>Medium</td><td>3.5%</td></tr>
+<tr><td><a href="#naked-triple">Naked triple</a></td><td>Medium</td><td>0.7%</td></tr>
+<tr><td><a href="#hidden-triple">Hidden triple</a></td><td>Medium</td><td>0.08%</td></tr>
+<tr><td><a href="#x-wing">X-Wing</a></td><td>Hard</td><td>1.5%</td></tr>
+<tr><td><a href="#swordfish">Swordfish</a></td><td>Hard</td><td>0.2%</td></tr>
+<tr><td><a href="#xy-wing">XY-Wing</a></td><td>Hard</td><td>5.3%</td></tr>
+<tr><td><a href="#xyz-wing">XYZ-Wing</a></td><td>Hard</td><td>0.7%</td></tr>
+<tr><td><a href="#skyscraper">Skyscraper</a></td><td>Expert</td><td>6.4%</td></tr>
+<tr><td><a href="#two-string-kite">2-String Kite</a></td><td>Expert</td><td>0.8%</td></tr>
+<tr><td><a href="#simple-coloring">Simple coloring</a></td><td>Expert</td><td>0.3%</td></tr>
+<tr><td><a href="#naked-quad">Naked quad</a></td><td>Expert</td><td>none of them</td></tr>
+<tr><td><a href="#hidden-quad">Hidden quad</a></td><td>Expert</td><td>none of them</td></tr>
+</tbody>
+</table>
+<p>A puzzle needs a technique if it cannot be solved without it, or only with more steps of a later one in this list. So the numbers depend on the order of the list and on our generator. In puzzles from another source they can be different.</p>
+<h2>Do fewer given numbers make a sudoku harder?</h2>
+<p>Hardly, in our sample. The average number of givens was almost the same at every level. What makes a sudoku hard is the technique it needs.</p>
+<table>
+<thead><tr><th>Level, by the hardest technique used</th><th>Share of the puzzles</th><th>Average number of givens</th></tr></thead>
+<tbody>
+<tr><td>Easy</td><td>76.7%</td><td>27.6</td></tr>
+<tr><td>Medium</td><td>11.5%</td><td>27.1</td></tr>
+<tr><td>Hard</td><td>4.8%</td><td>27.5</td></tr>
+<tr><td>Expert</td><td>7.1%</td><td>27.5</td></tr>
+</tbody>
+</table>
+<p>All of these puzzles are symmetric, and no symmetric pair of givens can be taken away without getting more than one solution. Puzzles that are made easy by adding extra numbers are not in the sample.</p>
+<h2>Easy techniques</h2>
+<p>These two are enough for most puzzles. You do not need notes for them.</p>
+<section class="technique" id="hidden-single">
+<div>
+<h3>Hidden single</h3>
+<p>In a row, column or box, a number has only one place left. Every other empty cell there is blocked, because the same number is already in its row, column or box.</p>
+<p><strong>In the picture:</strong> In box 2, the 1 can only go into the framed cell. The green 1s block the others.</p>
+<p><strong>How to find it:</strong> Go through the numbers one by one and ask where each can still go in a box. Start with the numbers that are on the board most often.</p>
+</div>
+<img src="img/sudoku-hidden-single.jpg" width="480" height="480" loading="lazy" alt="Hidden single example. In box 2, the 1 can only go into the framed cell. The green 1s block the others.">
+</section>
+<section class="technique" id="naked-single">
+<div>
+<h3>Naked single</h3>
+<p>Only one number is left for a cell, because the other eight are already in its row, column or box.</p>
+<p><strong>In the picture:</strong> The framed cell sees every number but 1, so it is 1.</p>
+<p><strong>How to find it:</strong> Look at cells whose row, column and box are already quite full.</p>
+</div>
+<img src="img/sudoku-naked-single.jpg" width="480" height="480" loading="lazy" alt="Naked single example. The framed cell sees every number but 1, so it is 1.">
+</section>
+<h2>Medium techniques</h2>
+<p>From here on, notes help a lot: write the possible numbers into the empty cells. Most of these techniques do not give you a number at once. They cross out notes, until a single appears.</p>
+<section class="technique" id="pointing">
+<div>
+<h3>Pointing</h3>
+<p>In a box, every place of a number is in the same row or column. The number has to be in one of those cells, so it can be crossed out in the rest of that row or column.</p>
+<p><strong>In the picture:</strong> In box 7, the 7 can only be in the two framed cells. Both are in row 7, so there is no other 7 in row 7.</p>
+<p><strong>How to find it:</strong> When a number has only two or three places in a box, check if they are in a line.</p>
+</div>
+<img src="img/sudoku-pointing.jpg" width="480" height="480" loading="lazy" alt="Pointing example. In box 7, the 7 can only be in the two framed cells. Both are in row 7, so there is no other 7 in row 7.">
+</section>
+<section class="technique" id="claiming">
+<div>
+<h3>Claiming</h3>
+<p>This is pointing the other way round. In a row or column, every place of a number is in the same box, so the number can be crossed out in the rest of that box.</p>
+<p><strong>In the picture:</strong> In row 6, the 4 can only be in the framed cells. Both are in box 5, so there is no other 4 in box 5.</p>
+<p><strong>How to find it:</strong> Look at rows and columns that have empty cells in only one or two boxes.</p>
+</div>
+<img src="img/sudoku-claiming.jpg" width="480" height="480" loading="lazy" alt="Claiming example. In row 6, the 4 can only be in the framed cells. Both are in box 5, so there is no other 4 in box 5.">
+</section>
+<section class="technique" id="naked-pair">
+<div>
+<h3>Naked pair</h3>
+<p>Two cells of a row, column or box have only the same two numbers left. Those two cells use up both numbers, so no other cell there can have them.</p>
+<p><strong>In the picture:</strong> In box 3, only 2 and 8 can go into the framed cells, so 2 and 8 are crossed out in the other cells of the box.</p>
+<p><strong>How to find it:</strong> Look for two cells with the same two notes.</p>
+</div>
+<img src="img/sudoku-naked-pair.jpg" width="480" height="480" loading="lazy" alt="Naked pair example. In box 3, only 2 and 8 can go into the framed cells, so 2 and 8 are crossed out in the other cells of the box.">
+</section>
+<section class="technique" id="hidden-pair">
+<div>
+<h3>Hidden pair</h3>
+<p>Two numbers can only go into the same two cells of a row, column or box. Those cells are then taken, so every other number can be crossed out in them.</p>
+<p><strong>In the picture:</strong> In row 2, the 6 and the 7 can only go into the framed cells, so nothing else can be there.</p>
+<p><strong>How to find it:</strong> Look at the places of the numbers, not at the cells: two numbers with the same two places.</p>
+</div>
+<img src="img/sudoku-hidden-pair.jpg" width="480" height="480" loading="lazy" alt="Hidden pair example. In row 2, the 6 and the 7 can only go into the framed cells, so nothing else can be there.">
+</section>
+<section class="technique" id="naked-triple">
+<div>
+<h3>Naked triple</h3>
+<p>Three cells have only three numbers left between them. Not every cell needs to have all three.</p>
+<p><strong>In the picture:</strong> In box 2, only 6, 7 and 8 can go into the framed cells, so the other cells of the box cannot have them.</p>
+<p><strong>How to find it:</strong> Collect the cells with two or three notes, and count how many different numbers three of them have.</p>
+</div>
+<img src="img/sudoku-naked-triple.jpg" width="480" height="480" loading="lazy" alt="Naked triple example. In box 2, only 6, 7 and 8 can go into the framed cells, so the other cells of the box cannot have them.">
+</section>
+<section class="technique" id="hidden-triple">
+<div>
+<h3>Hidden triple</h3>
+<p>Three numbers can only go into the same three cells, so nothing else can be in those cells.</p>
+<p><strong>In the picture:</strong> In row 7, the 1, the 2 and the 3 can only go into the framed cells.</p>
+<p><strong>How to find it:</strong> It often sits next to a naked pair or triple in the same row, column or box, and that one is easier to see.</p>
+</div>
+<img src="img/sudoku-hidden-triple.jpg" width="480" height="480" loading="lazy" alt="Hidden triple example. In row 7, the 1, the 2 and the 3 can only go into the framed cells.">
+</section>
+<h2>Hard techniques</h2>
+<p>These follow one number across the board, or three cells that depend on each other.</p>
+<section class="technique" id="x-wing">
+<div>
+<h3>X-Wing</h3>
+<p>In two rows a number can only be in the same two columns. Each of the two columns gets its number from these rows, so the number can be crossed out in the rest of both columns. It works with rows and columns swapped too.</p>
+<p><strong>In the picture:</strong> In rows 2 and 5, the 6 can only be in columns 3 and 5, so there is no other 6 in those columns.</p>
+<p><strong>How to find it:</strong> Follow one number, and note the rows where it has exactly two places. Two such rows with the same columns make an X-Wing.</p>
+</div>
+<img src="img/sudoku-x-wing.jpg" width="480" height="480" loading="lazy" alt="X-Wing example. In rows 2 and 5, the 6 can only be in columns 3 and 5, so there is no other 6 in those columns.">
+</section>
+<section class="technique" id="swordfish">
+<div>
+<h3>Swordfish</h3>
+<p>This is an X-Wing with three rows and three columns. A row does not need to have the number in all three columns.</p>
+<p><strong>In the picture:</strong> In rows 3, 4 and 7, the 3 can only be in columns 1, 2 and 7, so there is no other 3 in those columns.</p>
+<p><strong>How to find it:</strong> Look for rows where a number has two or three places, and find three rows that share three columns.</p>
+</div>
+<img src="img/sudoku-swordfish.jpg" width="480" height="480" loading="lazy" alt="Swordfish example. In rows 3, 4 and 7, the 3 can only be in columns 1, 2 and 7, so there is no other 3 in those columns.">
+</section>
+<section class="technique" id="xy-wing">
+<div>
+<h3>XY-Wing</h3>
+<p>Three cells have two numbers each. Whichever number goes into the middle one, one of the other two becomes the same third number. A cell that shares a row, column or box with both cannot have that number.</p>
+<p><strong>In the picture:</strong> The cell with the solid frame is 3 or 7. In both cases one of the dashed cells becomes 9, so the crossed-out 9 is impossible.</p>
+<p><strong>How to find it:</strong> Start from a cell with two notes, and look for two cells that it shares a row, column or box with, each with one of its numbers and the same third one.</p>
+</div>
+<img src="img/sudoku-xy-wing.jpg" width="480" height="480" loading="lazy" alt="XY-Wing example. The cell with the solid frame is 3 or 7. In both cases one of the dashed cells becomes 9, so the crossed-out 9 is impossible.">
+</section>
+<section class="technique" id="xyz-wing">
+<div>
+<h3>XYZ-Wing</h3>
+<p>Like an XY-Wing, but the middle cell has all three numbers. The crossed-out cell has to share a row, column or box with all three cells.</p>
+<p><strong>In the picture:</strong> The cell with the solid frame is 7, 8 or 9. In each case one of the framed cells becomes 7, so the crossed-out 7 is impossible.</p>
+<p><strong>How to find it:</strong> Look for a cell with three notes that has two cells with two of those three in its row, column or box.</p>
+</div>
+<img src="img/sudoku-xyz-wing.jpg" width="480" height="480" loading="lazy" alt="XYZ-Wing example. The cell with the solid frame is 7, 8 or 9. In each case one of the framed cells becomes 7, so the crossed-out 7 is impossible.">
+</section>
+<h2>Expert techniques</h2>
+<p>These follow a chain of either-or choices. You prove each step, so it is not guessing.</p>
+<section class="technique" id="skyscraper">
+<div>
+<h3>Skyscraper</h3>
+<p>In two rows a number has exactly two places each. One place from each row is in the same column, so at most one of those two is right, and at least one of the other two ends has to be. It works with columns too.</p>
+<p><strong>In the picture:</strong> In rows 2 and 4, the 4 has two places each. The solid ones share column 3, so at least one dashed cell is 4, and a cell that sees both dashed cells cannot be 4.</p>
+<p><strong>How to find it:</strong> It is an X-Wing that does not quite line up: only one pair of ends is in the same column.</p>
+</div>
+<img src="img/sudoku-skyscraper.jpg" width="480" height="480" loading="lazy" alt="Skyscraper example. In rows 2 and 4, the 4 has two places each. The solid ones share column 3, so at least one dashed cell is 4, and a cell that sees both dashed cells cannot be 4.">
+</section>
+<section class="technique" id="two-string-kite">
+<div>
+<h3>2-String Kite</h3>
+<p>A number has two places in a row and two in a column, and one end of both is in the same box. At most one of those two is right, so at least one of the far ends has to be.</p>
+<p><strong>In the picture:</strong> In row 7 and column 1, the 4 has two places each. The solid ones are both in box 7, so at least one dashed cell is 4, and the cell that sees both cannot be.</p>
+<p><strong>How to find it:</strong> Follow one number, and look for a row and a column with two places each that meet in a box.</p>
+</div>
+<img src="img/sudoku-two-string-kite.jpg" width="480" height="480" loading="lazy" alt="2-String Kite example. In row 7 and column 1, the 4 has two places each. The solid ones are both in box 7, so at least one dashed cell is 4, and the cell that sees both cannot be.">
+</section>
+<section class="technique" id="simple-coloring">
+<div>
+<h3>Simple coloring</h3>
+<p>Where a number has only two places in a row, column or box, one of them is right. Such pairs form a chain in which right and wrong places alternate. If two cells on the same side of the chain share a row, column or box, that whole side is wrong.</p>
+<p><strong>In the picture:</strong> The 5 is in every solid cell or in every dashed one. Two solid cells share a row, column or box, so the solid ones are wrong.</p>
+<p><strong>How to find it:</strong> Pick a number that has many pairs of places, and mark the ends of each pair with two colors in turn.</p>
+</div>
+<img src="img/sudoku-simple-coloring.jpg" width="480" height="480" loading="lazy" alt="Simple coloring example. The 5 is in every solid cell or in every dashed one. Two solid cells share a row, column or box, so the solid ones are wrong.">
+</section>
+<section class="technique" id="naked-quad">
+<div>
+<h3>Naked quad</h3>
+<p>Four cells have only four numbers left between them, so the other cells of that row, column or box cannot have them.</p>
+<p><strong>In the picture:</strong> In box 8, only 1, 2, 6 and 7 can go into the framed cells.</p>
+<p><strong>How to find it:</strong> It is rarely worth searching for: in our sample something easier always did the job.</p>
+</div>
+<img src="img/sudoku-naked-quad.jpg" width="480" height="480" loading="lazy" alt="Naked quad example. In box 8, only 1, 2, 6 and 7 can go into the framed cells.">
+</section>
+<section class="technique" id="hidden-quad">
+<div>
+<h3>Hidden quad</h3>
+<p>Four numbers can only go into the same four cells, so nothing else can be in those cells.</p>
+<p><strong>In the picture:</strong> In box 5, the 3, the 4, the 5 and the 7 can only go into the framed cells.</p>
+<p><strong>How to find it:</strong> As with the naked quad, there was always an easier way in our sample.</p>
+</div>
+<img src="img/sudoku-hidden-quad.jpg" width="480" height="480" loading="lazy" alt="Hidden quad example. In box 5, the 3, the 4, the 5 and the 7 can only go into the framed cells.">
+</section>
+<h2>Practice them</h2>
+<p>All the pictures are from <a href="sudoku-why.html">Sudoku Why</a>, an offline sudoku app for Android made by us. It explains these techniques on your own board when you ask for a hint, and gives you puzzles that need the one you want to practice.</p>
+<p><small>Counted in December 2026.</small></p>
+</main>
+<footer>
+<p>Made by Kutyusz. Questions: <a href="mailto:kutyuszdev@gmail.com">kutyuszdev@gmail.com</a></p>
+<p><a href="sudoku-why.html">Sudoku Why</a> · <a href="sudoku-why-privacy-policy">Privacy policy</a> · <a href="index.html">All games</a></p>
+</footer>
+</body>
+</html>
