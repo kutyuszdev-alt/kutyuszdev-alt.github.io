@@ -7,7 +7,7 @@ Last changed: 2026-12-31
 
 [Magyarul lentebb](#adatvédelmi-tájékoztató--sketcherry)
 
-Sketcherry is a drawing app. It has no accounts and no purchases, and the developer runs no server and no analytics of their own. It never uploads your drawings. It shows one ad: a banner at the bottom of the screen, from Google AdMob.
+Sketcherry is a drawing app. It has no accounts and no purchases, and the developer runs no server and no analytics of their own. It never uploads your drawings. It shows one ad: a banner at the top of the screen, from Google AdMob.
 
 **What Google collects for the ads.** Your approximate location (worked out from the IP address), how you interact with the app (for example launches and taps), diagnostic data (for example crashes and loading times) and device identifiers (such as the advertising ID and the app set ID). Google uses it to show and measure ads, for analytics and to prevent fraud, and may share it with its ad partners. The data is sent over an encrypted connection. How Google uses it: https://policies.google.com/technologies/partner-sites
 
@@ -42,7 +42,7 @@ Alkalmazás: Sketcherry Androidra, csomagnév: `app.sketcherry`
 Kapcsolat: kutyuszdev@gmail.com
 Utolsó módosítás: 2026-12-31
 
-A Sketcherry rajzolóapp. Nincs benne fiók és vásárlás, a fejlesztőnek nincs szervere és saját analitikája. A rajzaidat soha nem tölti fel. Egy hirdetést mutat: a Google AdMob bannerét a képernyő alján.
+A Sketcherry rajzolóapp. Nincs benne fiók és vásárlás, a fejlesztőnek nincs szervere és saját analitikája. A rajzaidat soha nem tölti fel. Egy hirdetést mutat: a Google AdMob bannerét a képernyő tetején.
 
 **Mit gyűjt a Google a hirdetésekhez.** A hozzávetőleges helyedet (az IP-címből), az alkalmazáson belüli műveleteidet (például indítás, koppintás), diagnosztikai adatokat (például összeomlások, betöltési idők) és készülékazonosítókat (például a hirdetési azonosítót és az app set azonosítót). A Google hirdetések megjelenítésére és mérésére, elemzésre és csalásmegelőzésre használja ezeket, és megoszthatja hirdetési partnereivel. Az adatok titkosított kapcsolaton mennek. Hogyan használja fel a Google: https://policies.google.com/technologies/partner-sites
 
